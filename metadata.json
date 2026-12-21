@@ -1,0 +1,6 @@
+{
+  "name": "Ascend",
+  "description": "A Solo Leveling-inspired System self-improvement RPG with onboarding, Face Maxing AI scans & tutorials, daily quests, urge control, Room persistence, budget-aware food shop, and AI skill tutorials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

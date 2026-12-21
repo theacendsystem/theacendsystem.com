@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Ascend</string>
+    <string name="nav_dashboard">Status</string>
+    <string name="nav_face">Face</string>
+    <string name="nav_skills">Skills</string>
+    <string name="nav_rewards">Shop</string>
+    <string name="nav_profile">Hunter</string>
+    <string name="cd_onboarding_hero">Ascending system telemetry peak banner</string>
+    <string name="cd_skills_hero">Body movement wireframe artwork</string>
+    <string name="cd_foods_hero">Momos, fries, masala noodles, and chips on dark slate</string>
+    <string name="cd_face_hero">Holographic Solo Leveling face scan mesh</string>
+    <string name="cd_face_preview">Your uploaded face scan photo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add_task">Add daily quest</string>
+    <string name="cd_delete_task">Delete quest</string>
+    <string name="cd_close">Close</string>
+</resources>
